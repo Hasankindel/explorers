@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "651589048275",
+    "firebase_url": "https://explorersdials1-default-rtdb.firebaseio.com",
+    "project_id": "explorersdials1",
+    "storage_bucket": "explorersdials1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651589048275:android:b2de2f6cca8735d091c126",
+        "android_client_info": {
+          "package_name": "com.example.explorersdials1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCp0wNnjJje1vjjTsmW345RT2zZuZUlSQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
